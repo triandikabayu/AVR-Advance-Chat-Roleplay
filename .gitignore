@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database & cache
+chroma_db/
+chroma_db_test/
+chroma_db_test2/
+.pytest_cache/
+*.db
+
+# Testing
+tests/
+integration_test.py
